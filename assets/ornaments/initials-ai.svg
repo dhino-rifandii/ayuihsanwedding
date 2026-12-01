@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A653" />
+      <stop offset="50%" stop-color="#F3E5AB" />
+      <stop offset="70%" stop-color="#D9BD79" />
+      <stop offset="100%" stop-color="#9E782F" />
+    </linearGradient>
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Monogram A & I entwined luxury style -->
+  <g fill="url(#goldGrad)" filter="url(#goldGlow)">
+    <!-- Letter A -->
+    <path d="M78 42 C70 42 62 48 57 58 C52 68 50 78 48 88 C47 94 51 98 56 97 C61 96 64 92 65 86 C67 76 72 62 82 56 C86 54 91 55 94 59 L54 148 C51 154 46 158 39 159 C34 160 30 164 32 170 C34 175 40 176 48 174 C60 171 72 163 76 152 L91 118 L114 118 L120 134 C124 145 125 156 120 164 C116 170 120 176 126 175 C132 174 136 169 138 160 C142 144 135 128 127 114 L98 48 C94 44 86 42 78 42 Z M95 72 L110 106 L80 106 Z" />
+    <!-- Letter I overlapping gracefully -->
+    <path d="M125 45 C115 45 106 49 104 55 C102 60 106 64 112 64 C120 64 128 69 128 78 L128 140 C128 148 120 152 112 153 C107 153 104 157 105 162 C106 167 112 170 120 170 C135 170 148 163 150 148 L150 68 C150 54 139 45 125 45 Z" opacity="0.95" />
+    <!-- Subtle circular ring accent -->
+    <circle cx="100" cy="100" r="88" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.5"/>
+    <circle cx="100" cy="100" r="94" fill="none" stroke="url(#goldGrad)" stroke-width="0.75" opacity="0.3"/>
+  </g>
+</svg>

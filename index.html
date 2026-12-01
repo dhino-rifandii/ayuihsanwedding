@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>The Wedding of Ayu &amp; Ihsan | 13 Desember 2026</title>
+
+  <meta name="description"
+    content="Undangan Pernikahan Digital Ayu Khoirunnisa & Ihsan Nul Amal - Minggu, 13 Desember 2026 di Masjid Jami' Al-Husna Admiralty Residence, Jakarta Selatan.">
+  <meta name="theme-color" content="#3D505F">
+
+  <!-- Open Graph / Meta Sosial -->
+  <meta property="og:title" content="The Wedding of Ayu &amp; Ihsan">
+  <meta property="og:description"
+    content="Minggu, 13 Desember 2026 - Masjid Jami' Al-Husna Admiralty Residence, Jakarta Selatan.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/cover-floral.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- =================================================================
+       SECTION A: OPENING / COVER INVITATION FULLSCREEN
+  ================================================================== -->
+  <aside id="cover" class="cover-screen" aria-label="Sampul Undangan">
+    <div class="curtain-panel curtain-left" aria-hidden="true"></div>
+    <div class="curtain-panel curtain-right" aria-hidden="true"></div>
+    <div class="ornament ornament-top-right">
+      <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+    </div>
+    <div class="ornament ornament-bottom-left">
+      <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+    </div>
+
+    <div class="cover-content">
+      <div class="monogram-wrapper">
+        <img src="assets/ornaments/initials-ai.svg" alt="Monogram AI" class="monogram-logo">
+      </div>
+
+      <p class="subtitle-serif">THE WEDDING OF</p>
+
+      <div class="couple-script-wrap">
+        <h1 class="couple-title">Ayu <span class="ampersand">&amp;</span> Ihsan</h1>
+      </div>
+
+      <p class="wedding-date-tag">MINGGU, 13 DESEMBER 2026</p>
+
+      <div class="guest-card">
+        <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+        <h2 id="guest-name" class="guest-name">Tamu Undangan</h2>
+        <p class="guest-note">Mohon maaf jika ada kesalahan penulisan nama/gelar</p>
+      </div>
+
+      <button id="btn-open-invitation" class="btn btn-gold btn-open" type="button" aria-label="Buka Undangan">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+          <polyline points="22,6 12,13 2,6" />
+        </svg>
+        <span>BUKA UNDANGAN</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- =================================================================
+       MAIN WEBSITE CONTAINER (Revealed on Open)
+  ================================================================== -->
+  <div id="main-content" class="main-wrapper">
+
+    <!-- FLOATING CONTROLS: MUSIC & SHARE -->
+    <div class="floating-actions" aria-label="Kontrol Interaktif">
+      <button id="music-toggle" class="floating-btn music-btn" type="button" title="Nyalakan / Matikan Musik"
+        aria-label="Nyalakan / Matikan Musik">
+        <svg id="music-icon-playing" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2">
+          <circle cx="12" cy="12" r="10" />
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 2a10 10 0 0 1 10 10" />
+        </svg>
+        <svg id="music-icon-paused" class="icon is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
+        </svg>
+      </button>
+
+      <button id="btn-share" class="floating-btn share-btn" type="button" title="Bagikan Undangan"
+        aria-label="Bagikan Undangan">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- AUDIO PLAYER -->
+    <audio id="wedding-audio" loop preload="auto">
+      <source src="assets/audio/backsound.mp3" type="audio/mpeg">
+      <source src="assets/audio/backsound.wav" type="audio/wav">
+    </audio>
+
+    <!-- =================================================================
+         SECTION B: HERO SECTION
+    ================================================================== -->
+    <header id="hero" class="section section-dark hero-section">
+      <div class="ornament ornament-top-right">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="ornament ornament-bottom-left">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="container hero-content text-center">
+        <div class="bismillah-wrap reveal-fade">
+          <img src="assets/ornaments/bismillah.svg" alt="Bismillahir-Rahmanir-Rahim" class="bismillah-img">
+        </div>
+
+        <p class="arabic-greeting reveal-fade">Assalamu'alaikum Warahmatullahi Wabarakatuh</p>
+
+        <p class="hero-intro reveal-fade">
+          Dengan memohon rahmat dan ridho Allah Subhanahu Wa Ta'ala, kami mengundang Bapak/Ibu/Saudara/i untuk
+          menghadiri Resepsi Pernikahan kami:
+        </p>
+
+        <div class="hero-names-wrap reveal-scale">
+          <h2 class="hero-name">AYU KHOIRUNNISA</h2>
+          <div class="name-separator">
+            <span class="gold-line"></span>
+            <span class="ampersand-sign">&amp;</span>
+            <span class="gold-line"></span>
+          </div>
+          <h2 class="hero-name">IHSAN NUL AMAL</h2>
+        </div>
+
+        <div class="hero-date-badge reveal-fade">
+          <span class="date-part">MINGGU</span>
+          <span class="date-dot">•</span>
+          <span class="date-highlight">13</span>
+          <span class="date-dot">•</span>
+          <span class="date-part">2026</span>
+          <div class="month-handwritten">Desember</div>
+        </div>
+
+        <a href="#countdown" class="scroll-down-indicator" aria-label="Gulir ke Bawah">
+          <span>Gulir ke Bawah</span>
+          <svg class="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- =================================================================
+         SECTION C: COUPLE SECTION
+    ================================================================== -->
+    <section id="couple" class="section section-light couple-section">
+      <div class="ornament ornament-top-right">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="ornament ornament-bottom-left">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="container">
+        <div class="section-heading text-center reveal-fade">
+          <p class="tagline">MEMPELAI</p>
+          <h2 class="title">Kedua Mempelai</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">
+            Maha Suci Allah yang telah mempertemukan kami dalam ikatan suci pernikahan.
+          </p>
+        </div>
+
+        <div class="couple-grid">
+          <!-- MEMPELAI WANITA -->
+          <article class="couple-card reveal-left">
+            <div class="photo-frame">
+              <div class="photo-inner">
+                <img src="assets/images/bride.jpg" alt="Foto Ayu Khoirunnisa" class="couple-photo" loading="lazy">
+              </div>
+              <div class="frame-corner top-left"></div>
+              <div class="frame-corner bottom-right"></div>
+            </div>
+            <div class="couple-info text-center">
+              <h3 class="couple-fullname">Ayu Khoirunnisa</h3>
+              <p class="parentage">
+                Putri Ketiga dari<br>
+                <strong>Bapak Madhari (Alm)</strong> &amp; <strong>Ibu Aminah</strong>
+              </p>
+              <div class="couple-social">
+                <span class="bride-badge">Mempelai Wanita</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- DECORATIVE CENTER DIVIDER -->
+          <div class="couple-center-divider reveal-scale" aria-hidden="true">
+            <span class="divider-vertical-line"></span>
+            <div class="center-heart-badge">
+              <span>&amp;</span>
+            </div>
+            <span class="divider-vertical-line"></span>
+          </div>
+
+          <!-- MEMPELAI PRIA -->
+          <article class="couple-card reveal-right">
+            <div class="photo-frame">
+              <div class="photo-inner">
+                <img src="assets/images/groom.jpg" alt="Foto Ihsan Nul Amal" class="couple-photo" loading="lazy">
+              </div>
+              <div class="frame-corner top-left"></div>
+              <div class="frame-corner bottom-right"></div>
+            </div>
+            <div class="couple-info text-center">
+              <h3 class="couple-fullname">Ihsan Nul Amal</h3>
+              <p class="parentage">
+                Putra Pertama dari<br>
+                <strong>Bapak Sahipul</strong> &amp; <strong>Ibu Suryati</strong>
+              </p>
+              <div class="couple-social">
+                <span class="groom-badge">Mempelai Pria</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION D: QURANIC QUOTE SECTION
+    ================================================================== -->
+    <section id="quote" class="section section-dark quote-section">
+      <div class="ornament ornament-top-right">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="ornament ornament-bottom-left">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="container text-center quote-content">
+        <div class="quote-icon reveal-fade" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+            <path
+              d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+        </div>
+
+        <blockquote class="arabic-verse reveal-fade" dir="rtl" lang="ar">
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
+          مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+        </blockquote>
+
+        <p class="quote-translation reveal-fade">
+          "Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri,
+          agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.
+          Sesungguhnya yang demikian itu benar-benar terdapat tanda-tanda kebesaran-Nya bagi kaum yang berfikir."
+        </p>
+
+        <p class="quote-surah reveal-fade">— QS. Ar-Rum: 21 —</p>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION E: COUNTDOWN SECTION
+    ================================================================== -->
+    <section id="countdown" class="section section-dark countdown-section">
+      <div class="container text-center">
+        <div class="section-heading reveal-fade">
+          <p class="tagline">MENGHITUNG HARI</p>
+          <h2 class="title">Menuju Hari Bahagia</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">Minggu, 13 Desember 2026</p>
+        </div>
+
+        <div class="countdown-grid reveal-scale" aria-live="polite">
+          <div class="countdown-box">
+            <span id="cd-days" class="countdown-number">00</span>
+            <span class="countdown-label">Hari</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-hours" class="countdown-number">00</span>
+            <span class="countdown-label">Jam</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-minutes" class="countdown-number">00</span>
+            <span class="countdown-label">Menit</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-seconds" class="countdown-number">00</span>
+            <span class="countdown-label">Detik</span>
+          </div>
+        </div>
+
+        <div class="calendar-btn-wrap reveal-fade">
+          <a id="btn-add-calendar"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Ayu+%26+Ihsan&dates=20261213T020000Z/20261213T080000Z&details=Pernikahan+Ayu+Khoirunnisa+%26+Ihsan+Nul+Amal+di+Masjid+Jami+Al-Husna+Admiralty+Residence&location=Masjid+Jami'+Al-Husna+Admiralty+Residence,+Jakarta+Selatan"
+            target="_blank" rel="noopener noreferrer" class="btn btn-gold-outline">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>Simpan ke Google Calendar</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION F: WEDDING EVENT SECTION
+    ================================================================== -->
+    <section id="event" class="section section-light event-section">
+      <div class="ornament ornament-top-right">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="ornament ornament-bottom-left">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="container">
+        <div class="section-heading text-center reveal-fade">
+          <p class="tagline">WAKTU &amp; TEMPAT</p>
+          <h2 class="title">Rangkaian Acara</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">Insya Allah rangkaian acara pernikahan kami akan diselenggarakan pada:</p>
+        </div>
+
+        <div class="event-grid">
+          <!-- CARD AKAD NIKAH -->
+          <article class="event-card reveal-left">
+            <div class="event-badge">AKAD NIKAH</div>
+            <div class="event-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </div>
+            <h3 class="event-title">Akad Nikah</h3>
+            <p class="event-date">Minggu, 13 Desember 2026</p>
+            <p class="event-time">Pukul 09.00 – 10.00 WIB</p>
+            <div class="event-divider"></div>
+            <p class="event-location-name">Masjid Jami' Al-Husna Admiralty Residence</p>
+            <p class="event-address">Khusus Keluarga &amp; Kerabat Dekat</p>
+          </article>
+
+          <!-- CARD RESEPSI -->
+          <article class="event-card event-card-featured reveal-right">
+            <div class="event-badge">RESEPSI</div>
+            <div class="event-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3 class="event-title">Resepsi Pernikahan</h3>
+            <p class="event-date">Minggu, 13 Desember 2026</p>
+            <p class="event-time">Pukul 11.00 – 15.00 WIB</p>
+            <div class="event-divider"></div>
+            <p class="event-location-name">Masjid Jami' Al-Husna Admiralty Residence</p>
+            <p class="event-address">Segenap Tamu Undangan yang Terhormat</p>
+          </article>
+        </div>
+
+        <!-- LOCATION DETAILS & MAP -->
+        <div class="location-box reveal-fade">
+          <div class="location-header text-center">
+            <svg class="loc-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <h3 class="location-title">Masjid Jami' Al-Husna Admiralty Residence</h3>
+            <p class="location-full-address">
+              Jl. Admiralty Residence, RT.1/RW.1, Pd. Labu, Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota
+              Jakarta 12450
+            </p>
+          </div>
+
+          <div class="map-embed-wrapper">
+            <iframe title="Peta Lokasi Pernikahan"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.753882798725!2d106.78854447499106!3d-6.296038393693051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f1e149479b4d%3A0xc3b8a1c97a9f9393!2sMasjid%20Jami'%20Al-Husna%20Admiralty%20Residence!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              width="100%" height="340" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="location-actions text-center">
+            <a href="https://maps.google.com/?q=Masjid+Jami'+Al-Husna+Admiralty+Residence+Pondok+Labu+Cilandak+Jakarta+Selatan"
+              target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="3 11 22 2 13 21 11 13 3 11" />
+              </svg>
+              <span>Buka Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION G: WEDDING GIFT SECTION
+    ================================================================== -->
+    <section id="gift" class="section section-dark gift-section">
+      <div class="container text-center">
+        <div class="section-heading reveal-fade">
+          <p class="tagline">TANDA KASIH</p>
+          <h2 class="title">Wedding Gift</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">
+            Doa restu Anda merupakan karunia terindah bagi kami. Namun jika memberi adalah ungkapan kasih, kami dengan
+            tulus menerima melalui:
+          </p>
+        </div>
+
+        <div class="gift-cards-grid single-card">
+          <!-- CARD REKENING BANK BRI IHSAN NUL AMAL -->
+          <div class="bank-card reveal-scale">
+            <div class="bank-logo-wrap">
+              <span class="bank-chip"></span>
+              <span class="bank-name">BANK RAKYAT INDONESIA (BRI)</span>
+            </div>
+            <p class="account-label">Nomor Rekening</p>
+            <p id="acc-num-bri" class="account-number">024101042073504</p>
+            <p class="account-holder">a.n Ihsan Nul Amal</p>
+            <button class="btn btn-gold-sm btn-copy" data-target="acc-num-bri" type="button">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>Salin No. Rekening</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION J: RSVP SECTION
+    ================================================================== -->
+    <section id="rsvp" class="section section-light rsvp-section">
+      <div class="container">
+        <div class="section-heading text-center reveal-fade">
+          <p class="tagline">KONFIRMASI</p>
+          <h2 class="title">Reservasi Kehadiran</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">
+            Mohon kesediaan Bapak/Ibu/Saudara/i untuk mengonfirmasi kehadiran demi kenyamanan bersama.
+          </p>
+        </div>
+
+        <div class="rsvp-form-card reveal-scale">
+          <form id="rsvp-form" novalidate>
+            <div class="form-group">
+              <label for="rsvp-name" class="form-label">Nama Lengkap</label>
+              <input type="text" id="rsvp-name" name="name" class="form-input" placeholder="Masukkan nama lengkap Anda"
+                required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group col-half">
+                <label for="rsvp-pax" class="form-label">Jumlah Tamu</label>
+                <select id="rsvp-pax" name="pax" class="form-select" required>
+                  <option value="1">1 Orang</option>
+                  <option value="2">2 Orang</option>
+                  <option value="3">3 Orang</option>
+                  <option value="4">4 Orang</option>
+                </select>
+              </div>
+
+              <div class="form-group col-half">
+                <label for="rsvp-status" class="form-label">Konfirmasi Kehadiran</label>
+                <select id="rsvp-status" name="status" class="form-select" required>
+                  <option value="" disabled selected>Pilih Kehadiran</option>
+                  <option value="Hadir">Insya Allah Hadir</option>
+                  <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+                  <option value="Ragu">Masih Ragu</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-message" class="form-label">Ucapan &amp; Doa Restu</label>
+              <textarea id="rsvp-message" name="message" class="form-textarea" rows="4"
+                placeholder="Tuliskan ucapan dan doa terbaik untuk kedua mempelai..." required></textarea>
+            </div>
+
+            <div id="rsvp-feedback" class="form-feedback is-hidden" role="alert"></div>
+
+            <button id="btn-submit-rsvp" class="btn btn-gold btn-block" type="submit">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              <span>Kirim Konfirmasi &amp; Ucapan</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION K: GUEST WISHES SECTION
+    ================================================================== -->
+    <section id="wishes" class="section section-light wishes-section">
+      <div class="container">
+        <div class="section-heading text-center reveal-fade">
+          <p class="tagline">BUKU TAMU</p>
+          <h2 class="title">Untaian Doa &amp; Ucapan</h2>
+          <img src="assets/ornaments/divider-gold.svg" alt="" class="divider-ornament" aria-hidden="true">
+          <p class="subtitle">Terima kasih atas doa tulus yang telah Anda sampaikan.</p>
+        </div>
+
+        <div class="wishes-box reveal-fade">
+          <div class="wishes-header">
+            <span id="wishes-counter" class="wishes-count">Memuat ucapan...</span>
+          </div>
+
+          <div id="wishes-list" class="wishes-feed">
+            <!-- Populated via script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION L: CLOSING SECTION
+    ================================================================== -->
+    <footer id="closing" class="section section-dark closing-section">
+      <div class="ornament ornament-top-right">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+      <div class="ornament ornament-bottom-left">
+        <img src="assets/ornaments/floral-gold.svg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="container text-center closing-content">
+        <div class="closing-monogram reveal-scale">
+          <img src="assets/ornaments/initials-ai.svg" alt="Monogram AI" class="monogram-logo-sm">
+        </div>
+
+        <p class="closing-text reveal-fade">
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk
+          memberikan doa restu.
+        </p>
+
+        <p class="closing-salam reveal-fade">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+
+        <p class="closing-regards reveal-fade">Kami yang berbahagia,</p>
+
+        <div class="closing-families reveal-fade">
+          <div class="family-item">
+            <p class="family-name">Kel. Bapak Madhari (Alm)<br>&amp; Ibu Aminah</p>
+          </div>
+          <div class="family-amp">&amp;</div>
+          <div class="family-item">
+            <p class="family-name">Kel. Bapak Sahipul<br>&amp; Ibu Suryati</p>
+          </div>
+        </div>
+
+        <div class="closing-signature reveal-scale">
+          <h2 class="closing-couple">Ayu &amp; Ihsan</h2>
+          <p class="closing-date">13 DESEMBER 2026</p>
+        </div>
+
+        <div class="copyright-wrap">
+          <p class="copyright">&copy; 2026 Ayu &amp; Ihsan Wedding Invitation. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =================================================================
+         FLOATING BOTTOM NAVIGATION
+    ================================================================== -->
+    <nav class="bottom-nav" aria-label="Navigasi Bawah">
+      <a href="#hero" class="nav-item active" data-section="hero" aria-label="Beranda">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <polyline points="9 22 9 12 15 12 15 22" />
+        </svg>
+        <span>Awal</span>
+      </a>
+      <a href="#couple" class="nav-item" data-section="couple" aria-label="Mempelai">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+        <span>Mempelai</span>
+      </a>
+      <a href="#event" class="nav-item" data-section="event" aria-label="Acara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>Acara</span>
+      </a>
+      <a href="#gift" class="nav-item" data-section="gift" aria-label="Hadiah">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="20 12 20 22 4 22 4 12" />
+          <rect x="2" y="7" width="20" height="5" />
+          <line x1="12" y1="22" x2="12" y2="7" />
+          <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+          <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+        </svg>
+        <span>Hadiah</span>
+      </a>
+      <a href="#rsvp" class="nav-item" data-section="rsvp" aria-label="RSVP">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+        <span>RSVP</span>
+      </a>
+    </nav>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast-notification" role="status" aria-live="polite"></div>
+
+  </div> <!-- /main-wrapper -->
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>

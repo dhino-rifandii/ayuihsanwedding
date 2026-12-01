@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bismillahGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A653" />
+      <stop offset="50%" stop-color="#E5D198" />
+      <stop offset="100%" stop-color="#B38F3B" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="85" font-family="'Amiri', 'Traditional Arabic', serif" font-size="62" text-anchor="middle" fill="url(#bismillahGold)" letter-spacing="2">
+    بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+  </text>
+</svg>

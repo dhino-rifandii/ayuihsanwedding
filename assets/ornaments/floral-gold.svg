@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldStem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2CA85"/>
+      <stop offset="50%" stop-color="#C6A653"/>
+      <stop offset="100%" stop-color="#967425"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#goldStem)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main stem curve -->
+    <path d="M285,15 C230,25 150,60 100,120 C60,168 35,230 15,285" stroke-width="2.5"/>
+    <path d="M250,15 C200,45 130,85 85,150 C50,200 30,250 15,260" stroke-width="1.2" opacity="0.6"/>
+    
+    <!-- Leaves along stem -->
+    <!-- Leaf 1 -->
+    <path d="M240,32 C260,20 280,28 275,45 C255,42 245,38 240,32 Z" fill="#C6A653" fill-opacity="0.18" stroke-width="1.2"/>
+    <path d="M240,32 Q258,36 275,45" stroke-width="0.8"/>
+    
+    <!-- Leaf 2 -->
+    <path d="M205,58 C225,48 245,55 240,75 C220,70 210,65 205,58 Z" fill="#C6A653" fill-opacity="0.2" stroke-width="1.2"/>
+    <path d="M205,58 Q222,64 240,75" stroke-width="0.8"/>
+    
+    <!-- Leaf 3 -->
+    <path d="M165,88 C175,65 198,70 195,95 C180,95 170,92 165,88 Z" fill="#C6A653" fill-opacity="0.22" stroke-width="1.2"/>
+    
+    <!-- Flower Bud / Rose Blossom -->
+    <g transform="translate(145, 75) scale(0.9)">
+      <path d="M0,0 C-15,-20 15,-30 20,-10 C25,10 5,20 0,0 Z" fill="#D9BD79" fill-opacity="0.25" stroke-width="1.2"/>
+      <path d="M5,-5 C-2,-18 18,-22 18,-5" stroke-width="1"/>
+      <path d="M-8,-2 C-18,12 8,24 16,8" stroke-width="0.9"/>
+    </g>
+    
+    <!-- Leaf 4 -->
+    <path d="M125,125 C145,115 160,130 150,148 C135,142 128,135 125,125 Z" fill="#C6A653" fill-opacity="0.2" stroke-width="1.2"/>
+    
+    <!-- Big Flower Blossom -->
+    <g transform="translate(70, 160) scale(1.1)">
+      <!-- Petals -->
+      <path d="M0,0 C-25,-15 -20,-45 5,-40 C25,-35 30,-10 0,0 Z" fill="#D9BD79" fill-opacity="0.28" stroke-width="1.2"/>
+      <path d="M0,0 C20,-25 45,-15 40,10 C35,25 15,20 0,0 Z" fill="#C6A653" fill-opacity="0.22" stroke-width="1.2"/>
+      <path d="M0,0 C-10,25 15,40 30,25 C35,15 20,5 0,0 Z" fill="#D9BD79" fill-opacity="0.25" stroke-width="1.2"/>
+      <path d="M0,0 C-30,10 -35,-15 -15,-25" stroke-width="1.2"/>
+      <!-- Inner bud -->
+      <circle cx="5" cy="-5" r="8" fill="#C6A653" fill-opacity="0.4" stroke-width="1"/>
+    </g>
+
+    <!-- Leaf 5 -->
+    <path d="M65,205 C75,185 100,195 95,215 C80,215 70,210 65,205 Z" fill="#C6A653" fill-opacity="0.2" stroke-width="1.2"/>
+    
+    <!-- Leaf 6 (lower tip) -->
+    <path d="M38,245 C50,230 68,240 60,258 C45,255 40,250 38,245 Z" fill="#C6A653" fill-opacity="0.18" stroke-width="1.2"/>
+
+    <!-- Delicate tendrils and sparkles -->
+    <path d="M185,45 Q195,20 220,25" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <path d="M110,100 Q95,75 115,60" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <path d="M50,180 Q25,170 35,145" stroke-width="0.8" stroke-dasharray="2 3"/>
+    
+    <circle cx="225" cy="22" r="1.5" fill="#E2CA85"/>
+    <circle cx="118" cy="58" r="1.5" fill="#E2CA85"/>
+    <circle cx="33" cy="142" r="1.5" fill="#E2CA85"/>
+  </g>
+</svg>
