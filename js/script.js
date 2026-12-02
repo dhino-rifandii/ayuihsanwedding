@@ -418,7 +418,7 @@ async function loadAndRenderWishes() {
       const res = await fetch(WEDDING_CONFIG.googleScriptUrl);
       if (res.ok) {
         const liveWishes = await res.json();
-        if (Array.isArray(liveWishes) && liveWishes.length > 0) {
+        if (Array.isArray(liveWishes)) {
           wishes = liveWishes;
           localStorage.setItem('wedding_wishes_ayu_ihsan', JSON.stringify(liveWishes));
           renderWishesHtml(wishes);
